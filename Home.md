@@ -1,4 +1,4 @@
-# Welcome to the mocksewa wiki!      ### `(Author/Developer: Rupak(Johann))`
+## Welcome to the mocksewa wiki!      `(Dev: Rupak(Johann))`
 ***
 _January_
 ### Mocksewa developing phase begins
